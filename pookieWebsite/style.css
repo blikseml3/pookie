@@ -1,0 +1,109 @@
+body {
+    display: flex;
+    flex-direction: column;   /* stack vertically */
+    align-items: center;      /* center horizontally only */
+    margin: 0;
+    min-height: 100vh;        /* take full height */
+    background: linear-gradient(pink, purple);
+    padding-top: 50px; 
+}
+h1 {
+    font-family: cursive;
+    color: #ffffff;
+}
+
+
+#body2 {
+    display: flex;
+    justify-content: center;  /* horizontaal */
+    align-items: center;      /* verticaal */
+    height: 100vh;            /* volle schermhoogte */
+    margin: 0;
+    background: linear-gradient(rgb(226, 45, 166),red );
+}
+#box1{
+    display: flex;
+    flex-direction: column;
+    border-width: 5px;
+    height: auto;
+    width: auto;
+    margin: auto ;
+    align-items: center;
+    justify-content: center;
+   
+    
+}
+#box2{
+    display: flex;
+    flex-direction: column;
+    border-width: 5px;
+    height: auto;
+    width: auto;
+    margin: auto ;
+    align-items: center;
+    justify-content: center;
+}
+.gif{
+background-color: rgb(238, 109, 238);
+
+border: solid rgb(238, 109, 238);
+border-width: 50px;
+border-radius: 100px;
+
+position: relative;
+}
+.gif2{
+background-color: rgb(226, 45, 166);
+
+border: solid rgb(226, 45, 166);
+border-width: 50px;
+border-radius: 100px;
+
+position: relative;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;   /* horizontaal centreren */
+    gap: 15px;                 /* ruimte tussen de buttons */
+}
+
+
+
+
+
+
+.button{
+    border: 0px solid;
+    border-radius: 25px;
+    height: 100px;
+    width: 200px;
+    cursor: pointer;
+    background-color: rgb(253, 56, 82);
+    transition: transform 0.3s ease;
+    color: #ffffff;
+    text-shadow: #5627ff 1px 2px;
+    font-size: 30px;
+
+    
+}
+
+.button2{
+    border: 0px solid;
+    border-radius: 25px;
+    height: 100px;
+    width: 200px;
+    cursor: pointer;
+    font-family: cursive;
+    
+
+
+    background-color: rgb(94, 233, 94);
+    transition: transform 0.3s ease;
+    color: #ffffff;
+    text-shadow: #ff27db 1px 2px;
+    font-size: 30px;
+
+
+  
+}

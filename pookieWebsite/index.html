@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="header">who is the better partner?</h1>
+    <div id="box1"><img class="gif" src="images/hamtaro-toy.gif" alt="cute gif" style="width: 250px;height: 250px;">
+    <div class="button-container"><button onclick="Loet()" id="buttonLoet" class="button">Loet</button>
+    <a href="pagina2.html">
+        <button onclick="Jazz()" id="buttonJazz" class="button2"> Jazz-Lynn</button></div>
+    </a>
+</div>
+    <script>
+    let grootte = 1;
+    let grootte2 = 1
+        function Loet(){
+            
+               grootte *=0.9;
+               document.getElementById("buttonLoet").style.transform=`scale(${grootte})`;
+                grootte2 *=1.2;
+               document.getElementById("buttonJazz").style.transform=`scale(${grootte2})`;
+            };
+             
+        
+    </script>
+    <script>
+    
+             
+        
+    </script>
+</body>
+</html>
